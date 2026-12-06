@@ -123,3 +123,7 @@ Bu proje, **TUA AstroHackathon** kapsamında geliştirilmeye başlanmış olup, 
 
 ---
 *Bu proje MIT Lisansı ile korunmaktadır. Tüm çıktılar T.C. Milli Uzay Programı ve uluslararası uzay dökümantasyon standartlarıyla uyumlu olarak geliştirilmiştir.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
